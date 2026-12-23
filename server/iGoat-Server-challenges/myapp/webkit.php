@@ -8,7 +8,7 @@
    $statusCode = 200;
    $keyValue = array("key"=>"66435@J0hn");
    
-    $requestContentType = $_SERVER['HTTP_ACCEPT'];
+    $requestContentType = $_SERVER['HTTP_ACCEPT'] ?? '';
     $this->setHttpHeaders($requestContentType, $statusCode);
     
     if(strpos($requestContentType,'application/json') !== false){
@@ -43,6 +43,7 @@
     echo "Invalid attempt";
   }
   
+  $token = null;
   if($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST["token"]))
   {
     $token = $_POST["token"];

@@ -16,13 +16,13 @@ Most of what you'll need to run the server already comes with the default OS X
 install (Ruby, etc.), but there are a few external gem requirements, which you
 can install with the following command:
 
-sudo gem install sinatra json
+sudo gem install sinatra:4.2.2 json:3.3.2 webrick:1.9.2 rack:3.2.9 rackup:2.3.1
 
 RUNNING
 
-Simply invoke the igoat-server.rb script from the Terminal...
+Simply invoke the igoat_server.rb script from the Terminal...
 
-./igoat-server.rb
+./igoat_server.rb
 
 Ctrl-C to quit.
 

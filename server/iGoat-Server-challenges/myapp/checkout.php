@@ -2,17 +2,17 @@
 
 echo "<h1> Checkout </h1>";
 
-$checksum = $_POST['checksum'];
+$checksum = $_POST['checksum'] ?? '';
 $secret = "H@cKIm_2@15*nu11(0N";
 
-$newmsg = urldecode($_POST['msg']);
+$newmsg = urldecode($_POST['msg'] ?? '');
 
 
 if($checksum === hash("sha256", $secret . $newmsg))
 {
 	$a = explode("|" , $newmsg);
         $price = end($a);
-        echo $msg;
+        echo $msg ?? '';
       
         if(is_numeric($price))
         {

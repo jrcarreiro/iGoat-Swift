@@ -1,12 +1,12 @@
 PODS:
-  - Realm (10.7.6):
-    - Realm/Headers (= 10.7.6)
-  - Realm/Headers (10.7.6)
-  - RealmSwift (10.7.6):
-    - Realm (= 10.7.6)
+  - Realm (20.0.6):
+    - Realm/Headers (= 20.0.6)
+  - Realm/Headers (20.0.6)
+  - RealmSwift (20.0.6):
+    - Realm (= 20.0.6)
 
 DEPENDENCIES:
-  - RealmSwift (= 10.7.6)
+  - RealmSwift (= 20.0.6)
 
 SPEC REPOS:
   trunk:
@@ -14,9 +14,9 @@ SPEC REPOS:
     - RealmSwift
 
 SPEC CHECKSUMS:
-  Realm: ed860452717c8db8f4bf832b6807f7f2ce708839
-  RealmSwift: e31c4ddbcc42ac879313d656b86f9ca539f6f4f4
+  Realm: e63b3586386f7ab655dc890a9d0878870ebb1837
+  RealmSwift: 7955ebe63fa6e46cdaea394fa17758d1028dd594
 
-PODFILE CHECKSUM: f212cc9a572903ecd384ba7a18ba8c8726aaacb8
+PODFILE CHECKSUM: 3770c9d4abc9e1985fcc67991a31a54d651112f9
 
-COCOAPODS: 1.11.3
+COCOAPODS: 1.17.0

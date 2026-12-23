@@ -52,7 +52,7 @@
 			504 => 'Gateway Timeout',  
 			505 => 'HTTP Version Not Supported'
 	);
-	return ($httpStatus[$statusCode])? $httpStatus[$statusCode] :$status[500];
+	return ($httpStatus[$statusCode])? $httpStatus[$statusCode] : $httpStatus[500];
   }
  }
 ?>

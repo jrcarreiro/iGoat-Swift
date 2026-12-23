@@ -8,7 +8,11 @@ extension UIViewController {
     class func topVisibleViewController(of viewController: UIViewController? = nil) -> UIViewController {
         var viewController = viewController
         if viewController == nil {
-            viewController = UIApplication.shared.keyWindow?.rootViewController
+            viewController = UIApplication.shared.connectedScenes
+                .compactMap { $0 as? UIWindowScene }
+                .flatMap { $0.windows }
+                .first { $0.isKeyWindow }?
+                .rootViewController ?? UIApplication.shared.windows.first { $0.isKeyWindow }?.rootViewController
         }
         
         if let navigationController = viewController as? UINavigationController,

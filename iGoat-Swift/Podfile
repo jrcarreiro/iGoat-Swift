@@ -1,12 +1,11 @@
-# Uncomment the next line to define a global platform for your project
-# platform :ios, '9.0'
+platform :ios, '15.0'
 
 target 'iGoat-Swift' do
   # Comment the next line if you don't want to use dynamic frameworks
   use_frameworks!
 
   # Pods for iGoat-Swift
-  pod 'RealmSwift', '10.7.6'
+  pod 'RealmSwift', '20.0.6'
 #  pod 'CouchbaseLite-Swift', '3.0.0'
 #  pod 'CouchbaseLite', '2.5.0'
 
@@ -15,4 +14,12 @@ target 'iGoat-Swift' do
     # Pods for testing
   end
 
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
 end

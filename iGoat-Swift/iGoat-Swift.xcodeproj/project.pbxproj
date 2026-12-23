@@ -15,7 +15,7 @@
 		828ADF5820A4860800E935F3 /* PlistStorageExerciseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828ADF5620A4860800E935F3 /* PlistStorageExerciseViewController.swift */; };
 		828ADF5A20A48B6000E935F3 /* Credentials.plist in Resources */ = {isa = PBXBuildFile; fileRef = 828ADF5920A48B5F00E935F3 /* Credentials.plist */; };
 		82966AE4210C499E0000043F /* Sentinel.txt in Resources */ = {isa = PBXBuildFile; fileRef = 82966AE3210C499E0000043F /* Sentinel.txt */; };
-		82A87DD9214E800200E5A12A /* CouchbaseLite.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 82A87DD8214E800200E5A12A /* CouchbaseLite.framework */; };
+		82A87DD9214E800200E5A12A /* CouchbaseLite.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 82A87DD8214E800200E5A12A /* CouchbaseLite.xcframework */; };
 		82A87DDF214E810700E5A12A /* CouchBaseExerciseVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 82A87DDD214E810700E5A12A /* CouchBaseExerciseVC.xib */; };
 		82A87DE0214E810700E5A12A /* CouchBaseExerciseVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A87DDE214E810700E5A12A /* CouchBaseExerciseVC.swift */; };
 		82A87DE2214E86C900E5A12A /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 82A87DE1214E86C900E5A12A /* libz.tbd */; };
@@ -26,6 +26,7 @@
 		82FF641921576EEB0042D913 /* YapExerciseVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82FF641721576EEB0042D913 /* YapExerciseVC.swift */; };
 		82FF641A21576EEB0042D913 /* YapExerciseVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 82FF641821576EEB0042D913 /* YapExerciseVC.xib */; };
 		A238A977207897A2006C042F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A238A976207897A2006C042F /* AppDelegate.swift */; };
+		A67E00022026C00100000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A67E00012026C00100000001 /* SceneDelegate.swift */; };
 		A238A97C207897A2006C042F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A238A97A207897A2006C042F /* Main.storyboard */; };
 		A238A981207897A2006C042F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A238A97F207897A2006C042F /* LaunchScreen.storyboard */; };
 		A238A98C207897A2006C042F /* iGoat_SwiftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A238A98B207897A2006C042F /* iGoat_SwiftTests.swift */; };
@@ -120,7 +121,7 @@
 		A2C99F872096515F007E9BBE /* CutAndPasteExerciseVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = A2C99F5C2096515F007E9BBE /* CutAndPasteExerciseVC.xib */; };
 		A2C99F882096515F007E9BBE /* SocialEngineeringVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C99F5E2096515F007E9BBE /* SocialEngineeringVC.swift */; };
 		A2C99F892096515F007E9BBE /* SocialEngineeringVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = A2C99F5F2096515F007E9BBE /* SocialEngineeringVC.xib */; };
-		BDED1303298406CA008C023D /* CouchbaseLite.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BDED1302298406CA008C023D /* CouchbaseLite.framework */; };
+		BDED1303298406CA008C023D /* CouchbaseLite.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BDED1302298406CA008C023D /* CouchbaseLite.xcframework */; };
 		BDF016E329802CCA0004EE8D /* YapDatabaseConnection.m in Sources */ = {isa = PBXBuildFile; fileRef = BDF0160229802CC90004EE8D /* YapDatabaseConnection.m */; };
 		BDF016E429802CCA0004EE8D /* YapDatabaseTransaction.m in Sources */ = {isa = PBXBuildFile; fileRef = BDF0160429802CC90004EE8D /* YapDatabaseTransaction.m */; };
 		BDF016E529802CCA0004EE8D /* YapDatabaseConnectionState.m in Sources */ = {isa = PBXBuildFile; fileRef = BDF0160729802CC90004EE8D /* YapDatabaseConnectionState.m */; };
@@ -248,7 +249,7 @@
 		828ADF5620A4860800E935F3 /* PlistStorageExerciseViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PlistStorageExerciseViewController.swift; sourceTree = "<group>"; };
 		828ADF5920A48B5F00E935F3 /* Credentials.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Credentials.plist; sourceTree = "<group>"; };
 		82966AE3210C499E0000043F /* Sentinel.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Sentinel.txt; sourceTree = "<group>"; };
-		82A87DD8214E800200E5A12A /* CouchbaseLite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CouchbaseLite.framework; path = "iGoat-Swift/ThirdParty/CouchBase/CouchbaseLite.framework"; sourceTree = "<group>"; };
+		82A87DD8214E800200E5A12A /* CouchbaseLite.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = CouchbaseLite.xcframework; path = "iGoat-Swift/ThirdParty/CouchBase/CouchbaseLite.xcframework"; sourceTree = "<group>"; };
 		82A87DDD214E810700E5A12A /* CouchBaseExerciseVC.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CouchBaseExerciseVC.xib; sourceTree = "<group>"; };
 		82A87DDE214E810700E5A12A /* CouchBaseExerciseVC.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CouchBaseExerciseVC.swift; sourceTree = "<group>"; };
 		82A87DE1214E86C900E5A12A /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
@@ -261,6 +262,7 @@
 		A2238937E6CF07D9F8B13772 /* Pods-iGoat-SwiftTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iGoat-SwiftTests.debug.xcconfig"; path = "Target Support Files/Pods-iGoat-SwiftTests/Pods-iGoat-SwiftTests.debug.xcconfig"; sourceTree = "<group>"; };
 		A238A973207897A2006C042F /* iGoat-Swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iGoat-Swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A238A976207897A2006C042F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A67E00012026C00100000001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		A238A97B207897A2006C042F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		A238A980207897A2006C042F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		A238A982207897A2006C042F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -367,7 +369,7 @@
 		A2C99F5C2096515F007E9BBE /* CutAndPasteExerciseVC.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CutAndPasteExerciseVC.xib; sourceTree = "<group>"; };
 		A2C99F5E2096515F007E9BBE /* SocialEngineeringVC.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SocialEngineeringVC.swift; sourceTree = "<group>"; };
 		A2C99F5F2096515F007E9BBE /* SocialEngineeringVC.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SocialEngineeringVC.xib; sourceTree = "<group>"; };
-		BDED1302298406CA008C023D /* CouchbaseLite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CouchbaseLite.framework; sourceTree = "<group>"; };
+		BDED1302298406CA008C023D /* CouchbaseLite.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = CouchbaseLite.xcframework; sourceTree = "<group>"; };
 		BDF0160229802CC90004EE8D /* YapDatabaseConnection.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = YapDatabaseConnection.m; sourceTree = "<group>"; };
 		BDF0160329802CC90004EE8D /* YapDatabase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = YapDatabase.h; sourceTree = "<group>"; };
 		BDF0160429802CC90004EE8D /* YapDatabaseTransaction.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = YapDatabaseTransaction.m; sourceTree = "<group>"; };
@@ -581,12 +583,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				82A87DE8214E886100E5A12A /* SystemConfiguration.framework in Frameworks */,
-				82A87DD9214E800200E5A12A /* CouchbaseLite.framework in Frameworks */,
+				82A87DD9214E800200E5A12A /* CouchbaseLite.xcframework in Frameworks */,
 				82A87DE4214E884500E5A12A /* libstdc++.tbd in Frameworks */,
 				82A87DE2214E86C900E5A12A /* libz.tbd in Frameworks */,
 				A25B4F892095CC890065171C /* libsqlite3.tbd in Frameworks */,
 				D549FF54FDFCC63C56C22127 /* Pods_iGoat_Swift.framework in Frameworks */,
-				BDED1303298406CA008C023D /* CouchbaseLite.framework in Frameworks */,
+				BDED1303298406CA008C023D /* CouchbaseLite.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -686,6 +688,7 @@
 				A238AA362079A6A3006C042F /* Resources */,
 				A238AA182079A6A3006C042F /* Source */,
 				A238A976207897A2006C042F /* AppDelegate.swift */,
+				A67E00012026C00100000001 /* SceneDelegate.swift */,
 				A238A97A207897A2006C042F /* Main.storyboard */,
 				A238A97F207897A2006C042F /* LaunchScreen.storyboard */,
 				A238A982207897A2006C042F /* Info.plist */,
@@ -873,7 +876,7 @@
 				82A87DE3214E884500E5A12A /* libstdc++.tbd */,
 				82A87DE1214E86C900E5A12A /* libz.tbd */,
 				A25B4F882095CC7E0065171C /* libsqlite3.tbd */,
-				82A87DD8214E800200E5A12A /* CouchbaseLite.framework */,
+				82A87DD8214E800200E5A12A /* CouchbaseLite.xcframework */,
 				823D42EA2156D5B2001B138F /* Realm.framework */,
 				01D92E782B3D0FBA96329259 /* Pods_iGoat_Swift.framework */,
 				5AD226B821287E8B3D4C1E27 /* Pods_iGoat_SwiftTests.framework */,
@@ -1149,7 +1152,7 @@
 		BDED1301298406CA008C023D /* CouchBase */ = {
 			isa = PBXGroup;
 			children = (
-				BDED1302298406CA008C023D /* CouchbaseLite.framework */,
+				BDED1302298406CA008C023D /* CouchbaseLite.xcframework */,
 			);
 			path = CouchBase;
 			sourceTree = "<group>";
@@ -1864,6 +1867,7 @@
 				C0AF230020B816B200B13D26 /* CoreData.xcdatamodeld in Sources */,
 				BDF0170329802CCA0004EE8D /* YapDatabaseExtensionTransaction.m in Sources */,
 				A238A977207897A2006C042F /* AppDelegate.swift in Sources */,
+				A67E00022026C00100000002 /* SceneDelegate.swift in Sources */,
 				A238AA4E2079A6A3006C042F /* Exercise.swift in Sources */,
 				A238AA4A2079A6A3006C042F /* ExercisesVC.swift in Sources */,
 				BDF016F729802CCA0004EE8D /* YDBCKMappingTableInfo.m in Sources */,
@@ -2090,7 +2094,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -2143,7 +2147,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -2159,23 +2163,28 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = "";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/iGoat-Swift/ThirdParty/CouchBase\"",
 					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty/CouchBase",
 					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty/Realm",
 				);
-				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/iGoat-Swift/ThirdParty";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty",
+				);
 				INFOPLIST_FILE = "iGoat-Swift/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				OTHER_LDFLAGS = "-ObjC";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "OWASP.iGoat-Swifth";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/iGoat-Objc-Bridging-Header.h";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -2188,23 +2197,28 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = "";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/iGoat-Swift/ThirdParty/CouchBase\"",
 					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty/CouchBase",
 					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty/Realm",
 				);
-				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/iGoat-Swift/ThirdParty";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/iGoat-Swift/ThirdParty",
+				);
 				INFOPLIST_FILE = "iGoat-Swift/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				OTHER_LDFLAGS = "-ObjC";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "OWASP.iGoat-Swifth";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/iGoat-Objc-Bridging-Header.h";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -2217,10 +2231,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "iGoat-SwiftTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "OWASP.iGoat-SwiftTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iGoat-Swift.app/iGoat-Swift";
 			};
@@ -2234,10 +2249,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "iGoat-SwiftTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "OWASP.iGoat-SwiftTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iGoat-Swift.app/iGoat-Swift";
 			};

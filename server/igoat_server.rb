@@ -1,5 +1,10 @@
 #!/usr/bin/env ruby
 
+# Current OpenSSL rejects the existing 1024-bit training certificates unless
+# the security level is lowered before the SSL library is loaded.
+legacy_openssl_conf = File.expand_path('openssl-legacy.cnf', __dir__)
+ENV['OPENSSL_CONF'] = legacy_openssl_conf if File.exist?(legacy_openssl_conf)
+
 #==============================================================================
 #
 # iGoat Server
@@ -59,11 +64,31 @@ require 'webrick'
 require 'webrick/https'
 require 'openssl'
 require 'json'
+require 'rackup'
+
+begin
+  require 'rack/handler/webrick'
+rescue LoadError
+  require 'rackup/handler/webrick'
+end
+
+def run_webrick(app, options)
+  kwargs = {}
+  options.each { |key, value| kwargs[key.to_sym] = value }
+  kwargs[:BindAddress] ||= "0.0.0.0"
+  if defined?(Rack::Handler) && defined?(Rack::Handler::WEBrick)
+    Rack::Handler::WEBrick.run(app, kwargs)
+  else
+    Rackup::Handler::WEBrick.run(app, **kwargs)
+  end
+end
 
 $request_count = 0
 $mutex = Mutex.new
 
 class GoatServer < Sinatra::Base
+  set :host_authorization, { permitted_hosts: [] }
+  set :protection, except: [:host_authorization]
 
   # Endpoint definitions.
   post "/igoat/user" do
@@ -130,6 +155,8 @@ class GoatServer < Sinatra::Base
 end
 
 class HostileSSLServer < Sinatra::Base
+  set :host_authorization, { permitted_hosts: [] }
+  set :protection, except: [:host_authorization]
 
   # Endpoint definitions.
   post "/igoat/exercise/certificatePinning" do
@@ -220,13 +247,13 @@ server_threads = []
 
 goatServer_options_hashes.each do |options_hash|
   server_threads << Thread.new(options_hash) { |options|
-    Rack::Handler::WEBrick.run(GoatServer, options)
+    run_webrick(GoatServer, options)
   }
 end
 
 hostileSSLServer_options_hashes.each do |options_hash|
   server_threads << Thread.new(options_hash) { |options|
-    Rack::Handler::WEBrick.run(HostileSSLServer, options)
+    run_webrick(HostileSSLServer, options)
   }
 end
 

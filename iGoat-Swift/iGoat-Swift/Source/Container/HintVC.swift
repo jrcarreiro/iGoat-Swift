@@ -1,5 +1,5 @@
-
 import UIKit
+import WebKit
 
 class HintVC: UIViewController {
     var exercise: Exercise? {
@@ -47,8 +47,8 @@ class HintVC: UIViewController {
         }
     }
     
-    func configureWebviewWith(htmlText: String) -> UIWebView {
-        let webView = UIWebView()
+    func configureWebviewWith(htmlText: String) -> WKWebView {
+        let webView = WKWebView()
         let baseURL = URL(fileURLWithPath: Bundle.main.resourcePath!, isDirectory: true)
         webView.loadHTMLString(htmlText, baseURL: baseURL)
         return webView
